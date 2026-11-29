@@ -4544,3 +4544,53 @@ collected_at,route_id,origin,destination,distance_miles,traffic_seconds,typical_
 2026-11-28 18:30:10,48,Buffalo Bayou Park,Houston Farmers Market,5.703,687.0,633.528,Saturday,18
 2026-11-28 18:30:10,49,Houston City College West Loop Campus,Alief Community Park,10.061,1088.1,1067.513,Saturday,18
 2026-11-28 18:30:11,50,Houston Museum of Natural Science,Houston City Hall,6.707,729.9,658.549,Saturday,18
+2026-11-29 02:39:23,1,Houston City College,Houston City College West Loop Campus,5.991,625.8,642.574,Sunday,2
+2026-11-29 02:39:23,2,Houston City College,Houston City College Northeast - Northline Campus,7.301,777.1,788.706,Sunday,2
+2026-11-29 02:39:23,3,Houston City College,Rice University,3.135,755.0,856.08,Sunday,2
+2026-11-29 02:39:23,4,Discovery Green,Hermann Park,4.807,701.8,773.95,Sunday,2
+2026-11-29 02:39:24,5,Discovery Green,University of Houston,3.454,718.0,819.239,Sunday,2
+2026-11-29 02:39:24,6,Houston City College West Loop Campus,Levy Park,2.871,462.5,517.175,Sunday,2
+2026-11-29 02:39:24,7,Houston City College West Loop Campus,Hermann Park,6.28,791.6,843.434,Sunday,2
+2026-11-29 02:39:24,8,Houston City College Northeast - Northline Campus,Discovery Green,6.761,685.2,782.013,Sunday,2
+2026-11-29 02:39:24,9,Memorial Park,Discovery Green,5.76,790.6,837.848,Sunday,2
+2026-11-29 02:39:25,10,Rice University,Space Center Houston,28.13,2030.4,2116.497,Sunday,2
+2026-11-29 02:39:25,11,Central Library,Houston Museum of Natural Science,4.832,600.2,641.841,Sunday,2
+2026-11-29 02:39:25,12,University of Houston,NRG Arena,9.176,856.7,913.944,Sunday,2
+2026-11-29 02:39:25,13,Houston City College Northwest - Spring Branch Campus,Houston City College,15.892,1069.8,1096.369,Sunday,2
+2026-11-29 02:39:25,14,Houston City College West Loop Campus,Houston City College Northwest - Spring Branch Campus,11.253,861.3,892.762,Sunday,2
+2026-11-29 02:39:26,15,Houston Sports Park,Discovery Green,9.762,790.5,841.159,Sunday,2
+2026-11-29 02:39:26,16,Emancipation Park,Memorial Park,10.251,833.2,896.597,Sunday,2
+2026-11-29 02:39:26,17,POST Houston,Rice University,6.645,1128.5,1253.226,Sunday,2
+2026-11-29 02:39:26,18,Menil Collection,University of Houston,5.611,740.4,809.189,Sunday,2
+2026-11-29 02:39:26,19,Children's Museum of Houston,Discovery Green,3.74,525.2,569.527,Sunday,2
+2026-11-29 02:39:27,20,Holocaust Museum Houston,Houston City College West Loop Campus,6.125,708.1,725.335,Sunday,2
+2026-11-29 02:39:27,21,The University of Texas Health Science Center,NRG Arena,1.697,322.0,341.417,Sunday,2
+2026-11-29 02:39:27,22,University of Houston - Clear Lake,Space Center Houston,4.448,560.3,667.831,Sunday,2
+2026-11-29 02:39:27,23,San Jacinto College South Campus,University of Houston - Clear Lake,9.126,1065.1,1219.297,Sunday,2
+2026-11-29 02:39:27,24,Eleanor Tinsley Park,Houston Sports Park,11.601,1171.8,1263.293,Sunday,2
+2026-11-29 02:39:27,25,Spotts Park,Houston City College,2.481,576.9,581.797,Sunday,2
+2026-11-29 02:39:27,26,Lamar Park,Houston Museum of Natural Science,2.245,421.5,449.401,Sunday,2
+2026-11-29 02:39:27,27,MacGregor Park,Central Library,6.873,756.5,816.846,Sunday,2
+2026-11-29 02:39:28,28,Herman Brown Park,Discovery Green,7.797,616.3,644.767,Sunday,2
+2026-11-29 02:39:28,29,Buffalo Bayou Park,Houston City College Northwest - Spring Branch Campus,11.929,886.6,887.981,Sunday,2
+2026-11-29 02:39:28,30,Houston City Hall,Hermann Park,6.05,711.4,800.263,Sunday,2
+2026-11-29 02:39:28,31,Houston Farmers Market,Discovery Green,5.611,595.7,674.807,Sunday,2
+2026-11-29 02:39:28,32,Heights Neighborhood Library,Rice University,9.812,1237.9,1369.379,Sunday,2
+2026-11-29 02:39:29,33,Bayou Bend Collection and Gardens,Hermann Park,5.694,900.2,1011.044,Sunday,2
+2026-11-29 02:39:29,34,Houston Arboretum Park,Houston City College West Loop Campus,4.424,517.7,565.175,Sunday,2
+2026-11-29 02:39:29,35,Gerald D. Hines Waterwall Park,Memorial Park,3.646,505.0,541.822,Sunday,2
+2026-11-29 02:39:29,36,McGovern Centennial Gardens,University of Houston,4.816,590.3,633.228,Sunday,2
+2026-11-29 02:39:29,37,Hermann Square,Rice University,6.135,979.6,1077.523,Sunday,2
+2026-11-29 02:39:29,38,Market Square Park,NRG Arena,9.875,841.8,940.036,Sunday,2
+2026-11-29 02:39:29,39,Midtown Park,Levy Park,3.614,447.9,439.374,Sunday,2
+2026-11-29 02:39:30,40,Eastwood Park,Space Center Houston,24.291,1688.8,1797.731,Sunday,2
+2026-11-29 02:39:30,41,Mason Park,Discovery Green,6.937,860.5,940.423,Sunday,2
+2026-11-29 02:39:30,42,George Bush Park,Rice University,22.591,1935.1,2009.979,Sunday,2
+2026-11-29 02:39:30,43,Cullen Park,Houston City College West Loop Campus,20.494,1349.8,1424.029,Sunday,2
+2026-11-29 02:39:30,44,Bear Creek Pioneers Park,Discovery Green,22.111,2000.7,2250.535,Sunday,2
+2026-11-29 02:39:31,45,Kingwood Branch Library,Houston City Hall,28.105,1810.3,1931.211,Sunday,2
+2026-11-29 02:39:31,46,Jesse Jones Park,Memorial Park,28.035,1919.6,1969.919,Sunday,2
+2026-11-29 02:39:31,47,Fonde Park,Houston Sports Park,12.02,829.4,859.465,Sunday,2
+2026-11-29 02:39:31,48,Buffalo Bayou Park,Houston Farmers Market,5.821,591.9,587.89,Sunday,2
+2026-11-29 02:39:31,49,Houston City College West Loop Campus,Alief Community Park,10.061,879.0,968.962,Sunday,2
+2026-11-29 02:39:31,50,Houston Museum of Natural Science,Houston City Hall,4.457,480.6,502.862,Sunday,2
